@@ -14,7 +14,7 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        java-version: [ '21', '25' ]
+        java-version: [ '17', '21', '25' ]
     steps:
       - name: Checkout code
         uses: actions/checkout@v6
@@ -35,7 +35,7 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        java-version: [ '21', '25' ]
+        java-version: [ '17', '21', '25' ]
     steps:
       - name: Checkout code
         uses: actions/checkout@v6

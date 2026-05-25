@@ -3,7 +3,7 @@
 ## Getting Started
 
 1. Fork and clone the repository
-2. Ensure Java 21 and Maven 3.8+ are installed
+2. Ensure Java 17 and Maven 3.8+ are installed
 3. Run `mvn clean verify` — all checks must pass before you start
 
 ## Branching
