@@ -16,7 +16,7 @@ A lightweight, fluent Java library for building parameterized SQL queries and fi
 - SQL dialect support: Standard, MySQL, SQLite
 - **Global and per-query configuration of defaults (e.g., dialect, columns, limit, LIKE wrapping) via `QueryBuilderDefaults`**
 - In-memory filtering via `QueryableStorage`
-- Zero runtime dependencies, pure Java 21+
+- Zero runtime dependencies, pure Java 17+
 
 ## Installation
 
